@@ -1,0 +1,38 @@
+header{
+    background-color: rgb(67, 65, 65);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transform: rotate(90deg);
+}
+nav ul{
+    gap: 20px;
+    list-style: none;
+    display: flex;
+    color: #000000CC;
+    font-size: 16px;
+    font-family: "Inter";
+}
+header button{
+    border: 1px solid #3D9C02;
+    background-color: #3D9C02;
+    border-radius: 100px;
+    height: 40px;
+    width: 133px;
+    color: #FFFFFFCC;
+    font-family: "Inter";
+}
+body{
+    background-image: url(b1c.png);
+    background-size: 100%;
+    transform: rotate(90deg);
+    background-repeat: no-repeat;
+}
+.sr-text h1{
+    height: 203px;
+    width: 701px;
+    font-size: 65px;
+    font-family: "Syne";
+    color: #FFFFFF;
+    transform: rotate(90deg);
+}

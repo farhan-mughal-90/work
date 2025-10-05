@@ -1,0 +1,113 @@
+*{
+    margin: 0%;
+    padding: 0%;
+}
+header{
+    background-image: url(Vector\ 2.png);
+    background-position: right top;
+    background-repeat: no-repeat;
+    background-size: 50% 100%;
+}
+nav{
+    width: 95%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+nav button{
+    border: 1px solid #FFFFFF;
+    background-color: #FFFFFF;
+    height: 57px;
+    width: 198px;
+    font-size: 22px;
+    color: #FF9130;
+    border-radius: 77px;
+}
+ul{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+}
+li{
+    list-style: none;
+    font-size: 23px;
+}
+.hero{
+    width: 95%;
+    margin-top: 100px;
+    margin-left: 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.intro{
+    width: 45%;
+}
+.input-wrapper fieldset{
+    border: none;
+    box-shadow: 1px 1px 2px grey;
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+   border-radius: 20px;
+   padding: 5px;
+}
+.input-wrapper fieldset input{
+    font-size: 23px;
+    border: none;
+}
+.input-wrapper fieldset button{
+    border: 1px solid#FF9130;
+    background-color: #FF9130;
+    border-radius: 100px;
+    color: #FFFFFF;
+    font-size: 23px;
+    height: 55px;
+    width: 165px;
+}
+.parent-button{
+   display: flex;
+   align-items: center;
+   margin-top: 300px;
+   margin-left: -19px;
+   gap: 10px;
+}
+.child{
+display: flex;
+
+}
+.child span img{
+     position: absolute;
+    top: 620px;
+    left: 40px;
+}
+.child button{
+    border: 1px solid #FF9130;
+    background-color: #FF9130;
+    height: 60px;
+    width: 319px;
+    border-radius: 97px;
+    font-size: 33px;
+}
+.child-button span img{
+    position: absolute;
+    top: 625px;
+    left: 380px;
+}
+.child-button button{
+     border: 1px solid #FF9130;
+    background-color: #FF9130;
+    height: 60px;
+    width: 319px;
+    border-radius: 97px;
+    font-size: 33px;
+    color: #FFFFFF;
+}
+.burger{
+    position: relative;
+    left: 600px;
+    bottom: 600px;
+
+}
